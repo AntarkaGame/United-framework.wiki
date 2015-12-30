@@ -11,7 +11,7 @@ Welcome to the United-frameworks wiki!
 
 - United
 - Game
-- Behaviors
+- [Behaviors](https://github.com/fraxken/United-frameworks/wiki/United-Behaviors)
 - Game variable
 
 ***
