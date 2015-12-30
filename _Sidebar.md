@@ -14,3 +14,4 @@
 # Plugins
 
 - [Langage API](https://github.com/fraxken/United-frameworks/wiki/Langage-API)
+- [Char API](https://github.com/fraxken/United-frameworks/wiki/char-API)
