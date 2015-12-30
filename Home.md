@@ -16,7 +16,7 @@ Welcome to the United-frameworks wiki!
 
 ***
 
-- Triggers
+- [Triggers API](https://github.com/fraxken/United-frameworks/wiki/Triggers-API)
 - Scanner
 - [Storage API](https://github.com/fraxken/United-frameworks/wiki/Storage-API)
 - [Deltatime API](https://github.com/fraxken/United-frameworks/wiki/Deltatime-API)
