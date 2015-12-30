@@ -2,6 +2,7 @@ Welcome to the United-frameworks wiki!
 
 ## Collections
 
+- [Utils](https://github.com/fraxken/United-frameworks/wiki/Utils)
 - [Link](https://github.com/fraxken/United-frameworks/wiki/Link)
 
 ## Main class API
