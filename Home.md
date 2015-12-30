@@ -4,24 +4,37 @@ Welcome to the United-frameworks wiki!
 
 - [Utils](https://github.com/fraxken/United-frameworks/wiki/Utils)
 - [Link](https://github.com/fraxken/United-frameworks/wiki/Link)
+- Set
+- Dictionnary
 
 ## Main class API
 
 - United
 - Game
 - Behaviors
+- Game variable
 
 ***
 
+- Triggers
+- Scanner
 - [Storage API](https://github.com/fraxken/United-frameworks/wiki/Storage-API)
 - [Deltatime API](https://github.com/fraxken/United-frameworks/wiki/Deltatime-API)
 - [Timer API](https://github.com/fraxken/United-frameworks/wiki/Timer-API)
 - [Font API](https://github.com/fraxken/United-frameworks/wiki/Font-API)
 - [Tree API](https://github.com/fraxken/United-frameworks/wiki/Tree-API)
+- Worker
 
 ## Plugins API
 
 - [Langage API](https://github.com/fraxken/United-frameworks/wiki/Langage-API)
 - [Char API](https://github.com/fraxken/United-frameworks/wiki/char-API)
+- StackControls
+- 2D & 3D Area
+- soundController
+- playlist
+- ActorAnimation
+- Ray
+- textAnimation
 
 ## Plugins tutorial
