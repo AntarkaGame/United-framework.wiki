@@ -15,25 +15,92 @@ A.forEach( (value: number,key: string) => {
 
 ## Méthodes 
 
-#### static merge<T>(A: Link<T>,B:Link<T>)
-> Link<T>
+```typescript
+constructor()
+```
 
-#### add(key:string,value: T)
-> void 
+> Permet de construire le link ! 
 
-#### clone() 
-> Link<T>
+```typescript
+add(key: string,value: T) : void 
+```
 
-#### merge<T>(A: Link<T>)
-> void 
+> Permet d'ajouter une clé avec ça valeur.
 
-#### forEach(callback: (value:T,key?:string) => any)
-> void 
+```typescript
+update(key: string,new_value : any) : void
+```
 
-#### remove(key:string)
-> void 
+> Permet de mettre à jour une valeur.
 
-#### getValues(key: string)
-> T 
+```typescript
+remove(key : string) : void
+```
 
-#### getID(id : number) : string
+> Permet d'enlever une valeur du link.
+
+```typescript
+getValues(key: string) : T
+```
+
+> Permet d'avoir la valeur d'une clé.
+
+```typescript
+getID(id : number) : string
+```
+
+> Retourne la clé par rapport au array d'identifiant.
+
+```typescript
+clone() : Link<T>
+```
+
+> Permet de cloner un Link.
+
+```typescript
+merge(merged : Link<any>) : void
+```
+
+> Permet de merger un Link dans l'instance courante.
+
+```typescript
+first() : LinkPair<T>
+```
+
+> Renvoie le premier Link sous forme { key : K , value : V } 
+
+```typescript
+has(key: string) : boolean
+```
+
+> Permet de savoir si le link possède une clé ou non.
+
+```typescript
+nextOf(key:string) : string
+```
+
+> Retourne la valeur supérieur à key (ou la première valeur du link)
+
+```typescript
+prevOf(key:string) : string
+```
+
+> Retourne la valeur inférieur à key (ou la dernière valeur du link)
+
+```typescript
+get size() : number
+```
+
+> Retourne le nombre d'entrée(s) dans le link.
+
+```typescript
+get isEmpty() : boolean
+```
+
+> Permet de savoir si le link est vide ou non.
+
+```typescript
+clear() : void
+```
+
+> Permet de totalement vider le link.
