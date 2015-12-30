@@ -15,4 +15,6 @@ Welcome to the United-frameworks wiki!
 
 ## Plugins API
 
+- [Langage API](https://github.com/fraxken/United-frameworks/wiki/Langage-API)
+
 ## Plugins tutorial
