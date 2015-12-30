@@ -23,7 +23,7 @@ Welcome to the United-frameworks wiki!
 - [Timer API](https://github.com/fraxken/United-frameworks/wiki/Timer-API)
 - [Font API](https://github.com/fraxken/United-frameworks/wiki/Font-API)
 - [Tree API](https://github.com/fraxken/United-frameworks/wiki/Tree-API)
-- Worker
+- [Worker API](https://github.com/fraxken/United-frameworks/wiki/Worker-API)
 
 ## Plugins API
 
