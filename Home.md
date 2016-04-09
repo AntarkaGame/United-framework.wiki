@@ -4,7 +4,7 @@ United est un framework de jeu pour Superpowers. Il va vous permettre de gagner 
 
 - [Utils](https://github.com/fraxken/United-frameworks/wiki/Utils)
 - [Link](https://github.com/fraxken/United-frameworks/wiki/Link)
-- Set
+- [Set](https://github.com/fraxken/United-frameworks/wiki/Set)
 - Dictionnary
 
 ## Main class API
