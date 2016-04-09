@@ -33,11 +33,6 @@ United est un framework de jeu pour Superpowers. Il va vous permettre de gagner 
 - 2D & 3D Area
 - soundController
 - playlist
-- ActorAnimation
-- Ray
-- textAnimation
-- UI Set
-- Camera Set
 
 ## Behaviors
 
