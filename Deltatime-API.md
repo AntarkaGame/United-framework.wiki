@@ -22,7 +22,7 @@ update() {
 export interface dt_constructor {
     dt : number
     auto? : boolean // Auto start or not
-    while? : boolean
+    loop? : boolean
 }
 ```
 
@@ -44,7 +44,7 @@ constructor(conf : dt_constructor)
 ```typescript
 const DT : United.dt = new United.dt({
     dt : 5*United.fps // 5 secondes
-    while : false // Exec just one time
+    loop : false // Exec just one time
     auto : false // Dont start directly
 });
 ```
