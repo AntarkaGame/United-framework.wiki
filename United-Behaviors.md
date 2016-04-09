@@ -27,12 +27,6 @@ each()
 > Nouvelle méthode régulière qui s'exécute toutes les premières frame d'un cycle de jeu (FPS). Par défaut 1/60.
 
 ```typescript
-pause(tick : number) : void
-```
-
-> Permet de mettre en pause le script (totalement) sur un temps en frame.
-
-```typescript
 sync(o: any) : void
 ```
 
