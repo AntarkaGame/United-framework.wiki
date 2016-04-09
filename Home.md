@@ -17,7 +17,7 @@ United est un framework de jeu pour Superpowers. Il va vous permettre de gagner 
 ***
 
 - [Triggers API](https://github.com/fraxken/United-frameworks/wiki/Triggers-API)
-- Scanner
+- [Scanner](https://github.com/fraxken/United-frameworks/wiki/Scanner)
 - [Storage API](https://github.com/fraxken/United-frameworks/wiki/Storage-API)
 - [Deltatime API](https://github.com/fraxken/United-frameworks/wiki/Deltatime-API)
 - [Timer API](https://github.com/fraxken/United-frameworks/wiki/Timer-API)
