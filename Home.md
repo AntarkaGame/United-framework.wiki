@@ -29,7 +29,7 @@ United est un framework de jeu pour Superpowers. Il va vous permettre de gagner 
 
 - [Langage API](https://github.com/fraxken/United-frameworks/wiki/Langage-API)
 - [Char API](https://github.com/fraxken/United-frameworks/wiki/char-API)
-- StackControls
+- [StackControls](https://github.com/fraxken/United-frameworks/wiki/StackControls)
 - 2D & 3D Area
 - soundController
 - playlist
