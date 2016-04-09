@@ -2,6 +2,7 @@
 
 - [Utils](https://github.com/fraxken/United-frameworks/wiki/Utils)
 - [Link](https://github.com/fraxken/United-frameworks/wiki/Link)
+- [Set](https://github.com/fraxken/United-frameworks/wiki/Set)
 
 # API
 
