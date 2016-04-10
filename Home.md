@@ -15,19 +15,19 @@ United est un framework de jeu pour Superpowers. Il va vous permettre de gagner 
 
 ***
 
-- [Triggers API](https://github.com/fraxken/United-frameworks/wiki/Triggers-API) => A refaire
-- [Scanner](https://github.com/fraxken/United-frameworks/wiki/Scanner)
-- [Storage API](https://github.com/fraxken/United-frameworks/wiki/Storage-API)
-- [Deltatime API](https://github.com/fraxken/United-frameworks/wiki/Deltatime-API)
-- [Timer API](https://github.com/fraxken/United-frameworks/wiki/Timer-API)
+- [Triggers (déclencheur de fonction global complexe)](https://github.com/fraxken/United-frameworks/wiki/Triggers-API)
+- [Scanner (permet de grouper les acteurs d'une scène grâce au name prefix)](https://github.com/fraxken/United-frameworks/wiki/Scanner)
+- [Storage (API de storage plus complète que SP)](https://github.com/fraxken/United-frameworks/wiki/Storage-API)
+- [Deltatime (Permet de faire des frames timers)](https://github.com/fraxken/United-frameworks/wiki/Deltatime-API)
+- [Timer (Permet de crée des horloges de temps)](https://github.com/fraxken/United-frameworks/wiki/Timer-API)
 - [Font API](https://github.com/fraxken/United-frameworks/wiki/Font-API)
 - [Tree API](https://github.com/fraxken/United-frameworks/wiki/Tree-API)
-- [Worker API](https://github.com/fraxken/United-frameworks/wiki/Worker-API)
+- [Worker (Système de traitement lourd)](https://github.com/fraxken/United-frameworks/wiki/Worker-API)
 
 ## Plugins API
 
 - [Langage API](https://github.com/fraxken/United-frameworks/wiki/Langage-API)
-- [Char API](https://github.com/fraxken/United-frameworks/wiki/char-API)
+- [Char API ](https://github.com/fraxken/United-frameworks/wiki/char-API)
 - [StackControls](https://github.com/fraxken/United-frameworks/wiki/StackControls)
 - 2D & 3D Area
 - soundController
