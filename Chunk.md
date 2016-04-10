@@ -55,3 +55,47 @@ Permet de charger une liste de variables à partir d'un objet.
 loadObject(o: { [key:string] : any })
 ```
 ___
+
+Permet de déclarer une nouvelle variable.
+
+```javascript
+declare(name: string,variable) : void
+```
+___
+
+Permet de remove une variable du chunk. Renvoie false si la variable n'existe pas dans le chunk.
+
+```javascript
+remove(name: string) : boolean
+```
+___
+
+Permet de renomner une variable du chunk. Renvoie false si la variable n'existe pas.
+
+```javascript
+rename(name: string,newName: string) : boolean
+```
+
+> La méthode renvoie aussi false si name et newName sont de même valeur.
+___
+
+Permet de reset tout les variables du chunk à leur valeurs de base.
+
+```javascript
+resetAll() : void
+```
+___
+
+Permet de reset une variable seulement.
+
+```javascript
+resetVar(name: string) : boolean
+```
+___
+
+Permet de clear le chunk.
+
+```javascript
+clear() : void
+```
+___
