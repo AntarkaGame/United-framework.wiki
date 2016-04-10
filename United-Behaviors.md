@@ -30,6 +30,12 @@ each()
 sync(o: any) : void
 ```
 
+> Exécute une fonction à la prochaine frame!
+
+```typescript
+next(callback: United.callback<any>) : void
+```
+
 > Permet de charger un plugin sur le behavior.
 
 ```typescript
