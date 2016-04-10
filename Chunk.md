@@ -28,7 +28,7 @@ L'united framework vous permet aussi de restreindre l'existence du chunk à une 
 const PlayerChunk : United.Chunk = new United.Chunk(); 
 PlayerChunk.declare('level',0); 
 PlayerChunk.declare('defaultPosition',new Sup.Math.Vector(10,15,0));
-PlayerChunk.loadObjects({
+PlayerChunk.loadObject({
     "name" : "fraxken",
     "magicPower" : 85,
     "clan" : "Antarka"
