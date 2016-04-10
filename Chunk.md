@@ -9,13 +9,13 @@ var JeuInstance : United.Chunk = new United.Chunk();
 JeuInstance.declare('myVar',5);
 JeuInstance.declare('level',0);
 
-Sup.log(Game.$.level); // 0
+Sup.log(JeuInstance.$.level); // 0
 
 JeuInstance.$.level++; 
-Sup.log(Game.$.level); // 1
+Sup.log(JeuInstance.$.level); // 1
 
 JeuInstance.resetVar('level');
-Sup.log(Game.$.level); // 0
+Sup.log(JeuInstance.$.level); // 0
 ```
 
 Vos variables seront toujours accessible de partout si votre Chunk est en global.
