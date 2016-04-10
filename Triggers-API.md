@@ -1,16 +1,17 @@
-# Triggers API
+# Triggers API 2.0
 
 Les triggers sont comme des functions "global" avec une gestion un peu plus précise (notamment avec la possibilité de préciser le nombre d'exécution maximum d'un trigger).
 
 ```typescript
 awake() {
-    new United.triggers({
+    const myTrigger : United.triggers = new United.triggers({
         name : "test",
-        game : United.Game.name,
+        exec : 2,
         action : () => {
             Sup.log("Hello world!");
         }
     });
+    myTrigger.execute();
 }
 ```
 
@@ -21,21 +22,13 @@ awake() {
 
 ```typescript
 export interface trigger_constructor {
-    name : string
-    game? : string
-    action : United.callback<any> 
-    exec? : number
-    dt? : number
+    name : string // Nom du déclencheur
+    action : United.callback<any> // Callback
+    exec? : number // Nombre maximum d'exécution
 }
 ```
 
 ## Méthodes 
-
-```typescript
-static add(gameName : string) : void 
-```
-
-> Ajoute une exception pour une class game. (Le framework gère tout seul)
 
 ```typescript
 constructor(conf : trigger_constructor)
@@ -44,7 +37,7 @@ constructor(conf : trigger_constructor)
 > Permet de construire un trigger
 
 ```typescript
-execute() : void 
+execute() : boolean
 ```
 
 > Permet d'exécuter manuellement un trigger.
