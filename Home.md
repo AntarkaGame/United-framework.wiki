@@ -9,6 +9,8 @@ United est un framework de jeu pour Superpowers. Il va vous permettre de gagner 
 
 ## Main class API
 
+La base : 
+
 - [Game](https://github.com/fraxken/United-frameworks/wiki/Game)
 - [Behaviors](https://github.com/fraxken/United-frameworks/wiki/United-Behaviors)
 - [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
