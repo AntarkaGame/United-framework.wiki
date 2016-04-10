@@ -37,3 +37,9 @@ call(triggerName: string) : void
 ```
 
 > Permet d'appeler un trigger.
+
+```typescript
+main($: any) : void
+```
+
+> Cet méthode est un fork du Super.update avec une reprise du Chunk propre à l'instance de jeu en cours!
