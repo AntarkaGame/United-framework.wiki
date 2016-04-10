@@ -1,6 +1,6 @@
 # Chunk 
 
-Les chunks sur l'United frameworks permettent la gestion de chunk de variables. Ils vont permettrent une meilleure gestion des variables à travers vos jeux (en supprimant les variables qui se balade librement) et en vous offrant une vision un peu plus orienté objet.
+Les chunks sur l'United framework permettent de gérer les variables global. Les chunks offrent une vision orienté objet et une implémentation automatique et intelligente avec les autres composants du framework.
 
 ## Exemples 
 
@@ -18,7 +18,7 @@ JeuInstance.resetVar('level');
 Sup.log(JeuInstance.$.level); // 0
 ```
 
-Vos variables seront toujours accessible de partout si votre Chunk est en global.
+Vos variables seront toujours accessible de partout si votre Chunk est en global. L’intérêt numéro 2 du chunk est d'offrir un reseting facile. (Pour un jeu par niveau qui possède des mécaniques et des variables générique par exemple).
 
 ## Existence uniquement à travers une instance de jeu 
 
