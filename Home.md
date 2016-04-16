@@ -32,6 +32,7 @@ La base :
 - [Char API ](https://github.com/fraxken/United-frameworks/wiki/char-API)
 - [StackControls](https://github.com/fraxken/United-frameworks/wiki/StackControls)
 - [2D Zoning](https://github.com/fraxken/United-frameworks/wiki/2D-Zoning)
+- [Fade](https://github.com/fraxken/United-frameworks/wiki/Fade)
 - Audio
 
 ## Plugins tutorial
