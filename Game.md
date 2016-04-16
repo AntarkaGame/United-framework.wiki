@@ -66,5 +66,5 @@ awake() {
 Un plugin possède forcément une méthode `update`. Le loadPlugin enregistre aussi une instance de Chunk si nécessaire. Voiçi la méthode : 
 
 ```javascript
-
+loadPlugin<T,I>(plugin: { new(configuration): T }, configuration: I,chunkName?: string) : T
 ```
