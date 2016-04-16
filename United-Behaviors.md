@@ -47,5 +47,11 @@ call(triggerName: string) : void
 ```typescript
 main($: any) : void
 ```
+```typescript
+onAwake($: any) : void
+```
+```typescript
+onStart($: any) : void
+```
 
 > Cet méthode est un fork du Super.update avec une reprise du Chunk propre à l'instance de jeu en cours!
