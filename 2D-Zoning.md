@@ -9,12 +9,12 @@ class ChestBehavior extends United.AreaBehavior {
     
     public area : number = 2;
     
-    configure() {
-        this.target = Sup.getActor("Player");
+    configure($) {
+        this.target = $.player;
         this.area_length = this.area;
     }
     
-    in() {
+    in($) {
         Sup.log("player in chest Area!");
     }
 }
