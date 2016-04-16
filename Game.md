@@ -47,3 +47,24 @@ class PlayerBehavior extends United.Behavior {
 }
 Sup.registerBehavior(PlayerBehavior);
 ```
+
+## Chargement d'un plugin : 
+
+Voiçi un exemple de chargement de plugin : 
+
+```javascript
+awake() {
+    Game.init();
+    Game.loadPlugin<United.Fade,United.FadeConstructor>(United.Fade,{
+        fadeActor: Sup.getActor("Fade"),
+        defaultState : true,
+        autoStart: true
+    },"fade");
+}
+```
+
+Un plugin possède forcément une méthode `update`. Le loadPlugin enregistre aussi une instance de Chunk si nécessaire. Voiçi la méthode : 
+
+```javascript
+
+```
