@@ -3,7 +3,7 @@
 # Collections 
 
 - [Set](https://github.com/fraxken/United-frameworks/wiki/Set)
-- Chunk
+- [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
 - BinaryHeap
 - Queue
 - Stack
@@ -17,7 +17,6 @@
 - [Timer](https://github.com/fraxken/United-framework/wiki/Timer)
 - [Font](https://github.com/fraxken/United-frameworks/wiki/Font-API)
 - [Tree](https://github.com/fraxken/United-frameworks/wiki/Tree-API)
-- [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
 
 # Addons
 
