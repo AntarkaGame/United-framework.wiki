@@ -14,14 +14,29 @@ The first step is to build efficient and complete collections ! Right now we sti
 - PriorityQueue<T>
 - Stack<T>
 
+## How declare one of these collections ? 
+
+```ts
+const mySet : United.Collections.Set<string> = new United.Collections.Set(["mdr","xd","lol"]); 
+mySet.has("xd") // true
+```
+
+## Immutables
+
+We work on collections that can be immutables. Immutables collections are like constante variables, you can declare it with a initial value/values but you can update it after that. Right now you can make it with the freeze methode : 
+
+```ts
+mySet.freeze(); 
+```
+
 # 1.2 Core 
 
-The most important part of the framework is the Engine.
+The most important part of the framework is the Engine. You need to know how work the framework ( take the following schema to understand how he work together with addons, scenes & chunks).
 
 - Engine
 - Addons
 - Behavior 
-- Timer & Clock
+- Timer & Clock (Addons)
 - Scanner
 - Font & Tree
 
@@ -33,6 +48,8 @@ The most important part of the framework is the Engine.
 
 # Roadmap 
 
+- Better collections
+- Engine & Chunk work together to the same goal.
 - Astar addon
 - Camera addon (2D, 3D, Animated...) 
 - HTML5 UI Addon (Vanilla integration) 
