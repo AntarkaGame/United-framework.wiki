@@ -1,11 +1,11 @@
 # Scanner
 
-Le scanner permet de récupérer et stocker dans un objet un ensemble d'acteurs avec le même préfix. 
+The scanner can retrieve and store a set of actors sorting by prefix which allows a set of actions on specific groups.
 
 ## Exemple
 
 ```javascript
-let Scanner = new United.Scanner(this.actor,["UI_","TD_"]);
+const Scanner = new United.Scanner(this.actor,["UI_","TD_"]);
 Scanner.forEach("UI_",(actor: Sup.Actor) => {
     Sup.log(actor.getName());
 });
