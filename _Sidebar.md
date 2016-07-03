@@ -22,4 +22,4 @@
 
 - Audio
 - [StackControls](https://github.com/fraxken/United-frameworks/wiki/StackControls)
-- Shortcuts
+- [Mouse & Keyboard](https://github.com/fraxken/United-framework/wiki/Shortcuts)
