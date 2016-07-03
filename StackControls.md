@@ -1,5 +1,7 @@
 # StackControls 
 
+> Contribued by Purexo : @Purexo_ on twitter! 
+
 Permet de gérer des combinaisons d'actions et un support multikey pour une seul et même action. Permet aussi de gérer le clavier et le gamepad en même temps. 
 
 ## Exemple 
