@@ -2,7 +2,7 @@ The section wiki is here to help you to understand how work each part of the cor
 
 # Collections
 
-The first step is to build efficient and complete collections ! Right now we still have a lot of work on these collections to be sure they answer to the need and to the performance line.
+> Warning : Under development 
 
 - List<T> 
 - SortedList<T> (comming soon...) 
