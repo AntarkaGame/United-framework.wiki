@@ -9,17 +9,21 @@ class Building extends United.Addons {
     
     public mineral: number;
 
-    private timer : United.Timer;
+    private timer: United.Timer;
+    private day: number;
+    private delay: number;
     
-    constructor(public name: string,private ressourceByDay: number,private everyTime: number) {
+    constructor(public name: string,day: number,delay: number) {
         super();
         this.mineral = 0;
+        this.day = day;
+        this.delay = delay;
         this.timer = new United.Timer();
     }
     
     update() : void {
-        if(this.timer.walk(this.everyTime)) {
-            this.mineral += this.ressourceByDay;
+        if(this.timer.walk(this.delay)) {
+            this.mineral += this.day;
             this.emit("receivingMineral",this.mineral);
         }
     }
@@ -29,7 +33,7 @@ const MineralFactory : Building = new Building("MineralFactory",150,U.FPS * 15);
 const GazFactory : Building = new Building("GazFactory",30,U.FPS * 17);
 const PlasmaFactory : Building = new Building("PlasmaFactory",200,U.FPS * 60);
 
-MineralFactory.on("receivingMineral",function(mineral: number) {
+MineralFactory.on("receivingMineral",(mineral) => {
     // Catch event and update the interface ! 
     UIText.textRenderer.setText(`${mineral}`);
 });
