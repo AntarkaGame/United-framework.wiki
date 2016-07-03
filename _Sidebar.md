@@ -12,7 +12,7 @@
 
 - Engine
 - [Addons](https://github.com/fraxken/United-framework/wiki/Addons)
-- Behavior
+- [Behavior](https://github.com/fraxken/United-framework/wiki/Behavior)
 - [Scanner](https://github.com/fraxken/United-frameworks/wiki/Scanner)
 - [Timer](https://github.com/fraxken/United-framework/wiki/Timer)
 - [Font](https://github.com/fraxken/United-frameworks/wiki/Font-API)
