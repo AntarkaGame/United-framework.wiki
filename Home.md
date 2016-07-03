@@ -6,9 +6,9 @@ The first step is to build efficient and complete collections ! Right now we sti
 
 - List<T> 
 - SortedList<T> (comming soon...) 
-- Set<T>
+- Set [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Set)]
 - Dictionnary<K,V> (comming soon...) 
-- Chunk<I> 
+- Chunk [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Chunk)]
 - BinaryHeap<T>
 - Queue<T>
 - PriorityQueue<T>
