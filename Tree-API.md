@@ -1,22 +1,29 @@
 # Tree API
 
-Tree est un module qui va permettre un ensemble de vérification et d'intéractions avec les assets de l'arbre.
+This module allow a set of verification and interaction with the superpowers tree assets.
 
-```typescript
-const sceneJeu : string = "Assets/Scenes/Jeu";
-if(United.tree.exist(sceneJeu)) {
-    Sup.loadScene(sceneJeu);
+## Examples 
+
+```ts
+const sceneName : string = "Assets/Scenes/Game";
+if(United.tree.exist(sceneName)) {
+    Sup.loadScene(sceneName);
 }
 else {
-    Sup.log(`La scène => ${sceneJeu} est introuvable dans l'arbre superpowers!`);
+    Sup.log(`${sceneName} was not found in the superpowers tree.`);
 }
 ```
-
 
 ## Functions 
 
-```typescript
-function exist(path: string) : Sup.Asset
+> Test if the asset name exist or not !
+
+```ts
+exist(path: string) : Sup.Asset
 ```
 
-Renvoie un asset s'il le chemin de l'asset est correct, sinon la function retourne null; 
+> Test the type of asset (Sprite ? Models ?).. 
+
+```ts
+is(path: string,type: string) : boolean
+```
