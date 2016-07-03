@@ -1,8 +1,8 @@
 # Chunk 
 
-Chunks are used to manage global variables and reseatable variables. The chunks offer object-oriented vision, an automatic & intelligent implementation with the other components of the framework.
+Chunks are used to manage global variables and reseatable variables. The chunks offer object-oriented vision, an automatic & intelligent implementation with others components.
 
-> Warning : Do not use Chunk to replace behavior properties (this is a wrong and a bad solution). 
+> Warning : Do not use Chunk to replace behavior properties (this is a wrong solution). 
 
 # Example
 
