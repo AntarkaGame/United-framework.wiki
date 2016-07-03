@@ -1,38 +1,42 @@
-United est un framework de jeu pour Superpowers. Il va vous permettre de gagner un
+The united framework bring you a background structure to build your game. We build the framework code to be efficient and type safe. We are targeting a framework capable of controlling it's execution environment to be sure that all parts of the game is under control.
 
-## Collections
+# 1.1 Collections
 
-- [Utils](https://github.com/fraxken/United-frameworks/wiki/Utils)
-- [Link](https://github.com/fraxken/United-frameworks/wiki/Link)
-- [Set](https://github.com/fraxken/United-frameworks/wiki/Set)
-- Dictionnary
+The first step is to build efficient and complete collections ! Right now we still have a lot of work on these collections to be sure they answer to the need and to the performance line.
 
-## Main class API
+- List<T> 
+- SortedList<T> (comming soon...) 
+- Set<T>
+- Dictionnary<K,V> (comming soon...) 
+- Chunk<I> 
+- BinaryHeap<T>
+- Queue<T>
+- PriorityQueue<T>
+- Stack<T>
 
-La base : 
+# 1.2 Core 
 
-- [Game](https://github.com/fraxken/United-frameworks/wiki/Game)
-- [Behaviors](https://github.com/fraxken/United-frameworks/wiki/United-Behaviors)
-- [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
+The most important part of the framework is the Engine.
 
-***
+- Engine
+- Addons
+- Behavior 
+- Timer & Clock
+- Scanner
+- Font & Tree
 
-- [Triggers (déclencheur de fonction global complexe)](https://github.com/fraxken/United-frameworks/wiki/Triggers-API)
-- [Scanner (permet de grouper les acteurs d'une scène grâce au name prefix)](https://github.com/fraxken/United-frameworks/wiki/Scanner)
-- [Storage (API de storage plus complète que SP)](https://github.com/fraxken/United-frameworks/wiki/Storage-API)
-- [Deltatime (Permet de faire des frames timers)](https://github.com/fraxken/United-frameworks/wiki/Deltatime-API)
-- [Timer (Permet de crée des horloges de temps)](https://github.com/fraxken/United-frameworks/wiki/Timer-API)
-- [Font API](https://github.com/fraxken/United-frameworks/wiki/Font-API)
-- [Tree API](https://github.com/fraxken/United-frameworks/wiki/Tree-API)
-- [Worker (Système de traitement lourd)](https://github.com/fraxken/United-frameworks/wiki/Worker-API)
+# 1.3 Addons
 
-## Plugins API
+- Audio 
+- StackControls 
+- Shortcut (Input & Mouse) 
 
-- [Langage API](https://github.com/fraxken/United-frameworks/wiki/Langage-API)
-- [Char API ](https://github.com/fraxken/United-frameworks/wiki/char-API)
-- [StackControls](https://github.com/fraxken/United-frameworks/wiki/StackControls)
-- [2D Zoning](https://github.com/fraxken/United-frameworks/wiki/2D-Zoning)
-- [Fade](https://github.com/fraxken/United-frameworks/wiki/Fade)
-- Audio
+# Roadmap 
 
-## Plugins tutorial
+- Astar addon
+- Camera addon (2D, 3D, Animated...) 
+- HTML5 UI Addon (Vanilla integration) 
+- Vector UI Addon (Button,Container,Input, CSS Like editing...) 
+- Area (Multiple area, multiple form : Circle,Rectangle ...) for 2D / 3D.
+
+Your addon ? (pull request) ! 
