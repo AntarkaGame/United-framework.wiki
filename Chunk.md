@@ -24,7 +24,7 @@ Player.resetAll(); // Reset all variables of player chunk.
 ```
 
 ## Class methodes
----
+
 > Constructor with no argument.
 ```ts
 constructor()
@@ -69,4 +69,3 @@ resetAll() : void
 ```ts
 rename(varName: string,newName: string) : boolean
 ```
----
