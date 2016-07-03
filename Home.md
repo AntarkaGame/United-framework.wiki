@@ -34,7 +34,7 @@ The most important part of the framework is the Engine. You need to know how wor
 
 - Engine
 - Addons [[Documentation](https://github.com/fraxken/United-framework/wiki/Addons)]
-- Behavior 
+- Behavior [[Documentation](https://github.com/fraxken/United-framework/wiki/Behavior)]
 - Timer [[Documentation](https://github.com/fraxken/United-framework/wiki/Timer)]
 - Scanner [[Documentation](https://github.com/fraxken/United-framework/wiki/Scanner)]
 - Tree [[Documentation](https://github.com/fraxken/United-framework/wiki/Tree-API)]
