@@ -33,7 +33,7 @@ set.freeze();
 The most important part of the framework is the Engine. You need to know how work the framework ( take the following schema to understand how he work together with addons, scenes & chunks).
 
 - Engine
-- Addons
+- Addons [[Documentation](https://github.com/fraxken/United-framework/wiki/Addons)]
 - Behavior 
 - Timer [[Documentation](https://github.com/fraxken/United-framework/wiki/Timer)]
 - Scanner [[Documentation](https://github.com/fraxken/United-framework/wiki/Scanner)]
