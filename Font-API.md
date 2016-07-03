@@ -1,22 +1,21 @@
 # Font API
 
-Permet de gérer les fonts dans votre projet, la class est assez simple et légère. Par défault le framework implémente la police `Exo`.
+Allows to easily manage the fonts for your project through variable accessible from anywhere.
 
-## Exemples
+> Warning : The beta framework doesn't have default font, so rewrite the default font by your self.
 
-```typescript
+```ts
 this.actor.textRenderer.setFont(United.font.Default); 
 ```
 
-## Font de base 
+## Class methode
 
-- Default
-- Exo [regular]
-
-## Méthodes 
+These method can help you to add or get a font Asset at any moment of the game execution.
 
 ```typescript
-static add(name:string,font:Sup.Asset) : boolean
+static add(name:string,asset:Sup.Asset) : boolean
 ```
 
-Permet d'ajouter une font à n'importe quel moment du jeu ! 
+```typescript
+static get(fontName:string) : string
+```
