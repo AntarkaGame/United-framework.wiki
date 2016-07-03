@@ -40,6 +40,15 @@ The most important part of the framework is the Engine. You need to know how his
 - StackControls [[Documentation](https://github.com/fraxken/United-framework/wiki/StackControls)]
 - Mouse & Keyboard [[Documentation](https://github.com/fraxken/United-framework/wiki/Shortcuts)]
 
+#### Comming soon 
+
+- HTML5 UI
+- Vector UI
+- Astar
+- ActorAnimation 
+- Camera Set (2D, 3D, Show levels) with smooth movement.
+- Three CubeMap maker
+
 # Community Addons
 
 Pull request your own addon ! (Maybe he going to be official)
