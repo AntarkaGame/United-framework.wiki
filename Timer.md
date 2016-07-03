@@ -28,19 +28,19 @@ class gameBehavior extends Sup.Behavior {
 ## Class methode 
 
 ```ts
-constructor(autoStart?: boolean) 
+constructor(autoStart?: boolean = true) 
 ```
 
 ```ts
-public start()
+start() : void
 ```
 
 ```ts
-public stop() 
+stop() : void
 ```
 
 ```ts
-public reset() : void
+reset() : void
 ```
 
 Not implemented !
@@ -58,5 +58,5 @@ elapsed(elapsedFrame: number) : boolean
 
 Timer are updated by the Engine.
 ```ts
-public update() : void
+update() : void
 ```
