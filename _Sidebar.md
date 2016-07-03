@@ -11,7 +11,7 @@
 # Core
 
 - Engine
-- Addons
+- [Addons](https://github.com/fraxken/United-framework/wiki/Addons)
 - [Scanner](https://github.com/fraxken/United-frameworks/wiki/Scanner)
 - [Timer](https://github.com/fraxken/United-framework/wiki/Timer)
 - [Font](https://github.com/fraxken/United-frameworks/wiki/Font-API)
