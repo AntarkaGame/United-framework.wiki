@@ -22,7 +22,7 @@ const set: United.Collections.Set<string> = new United.Collections.Set(["mdr","x
 
 # Core 
 
-The most important part of the framework is the Engine. You need to know how work the framework ( take the following schema to understand how he work together with addons, scenes & chunks).
+The most important part of the framework is the Engine. You need to know how his work ! ( take the following schema to understand how the engine work together with addons, scenes & chunks).
 
 - Engine
 - Addons [[Documentation](https://github.com/fraxken/United-framework/wiki/Addons)]
