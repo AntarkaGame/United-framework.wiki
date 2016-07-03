@@ -10,10 +10,10 @@
 
 - Engine
 - Addons
-- [Scanner API](https://github.com/fraxken/United-frameworks/wiki/Scanner)
-- [Deltatime API](https://github.com/fraxken/United-frameworks/wiki/Deltatime-API)
-- [Font API](https://github.com/fraxken/United-frameworks/wiki/Font-API)
-- [Tree API](https://github.com/fraxken/United-frameworks/wiki/Tree-API)
+- [Scanner](https://github.com/fraxken/United-frameworks/wiki/Scanner)
+- [Timer](https://github.com/fraxken/United-framework/wiki/Timer)
+- [Font](https://github.com/fraxken/United-frameworks/wiki/Font-API)
+- [Tree](https://github.com/fraxken/United-frameworks/wiki/Tree-API)
 - [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
 
 # Addons
