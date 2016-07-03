@@ -39,7 +39,7 @@ MineralFactory.on("receivingMineral",(mineral) => {
 });
 ```
 
-No need to update these buildings... The engine do it for you ! That simplify many process where you need behavior. That doesn't means you dont need a real behavior with an actor when you make a graphical game ! But that can separate the update process properly (Behavior update for graphical update).
+No need to update these buildings... The engine do it for you ! That simplify many process where you need behavior. That doesn't means you dont need a real behavior with an actor when you make a graphical game ! But that can separate the update process properly and save the update component for renderer events.
 
 ## Complete Abstract class 
 
