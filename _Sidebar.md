@@ -2,7 +2,7 @@
 
 - [Set](https://github.com/fraxken/United-frameworks/wiki/Set)
 
-# API
+# Core
 
 - [Scanner API](https://github.com/fraxken/United-frameworks/wiki/Scanner)
 - [Storage API](https://github.com/fraxken/United-frameworks/wiki/Storage-API)
@@ -12,7 +12,7 @@
 - [Worker API](https://github.com/fraxken/United-frameworks/wiki/Worker-API)
 - [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
 
-# Plugins
+# Addons
 
 - [Langage API](https://github.com/fraxken/United-frameworks/wiki/Langage-API)
 - [Char API](https://github.com/fraxken/United-frameworks/wiki/char-API)
