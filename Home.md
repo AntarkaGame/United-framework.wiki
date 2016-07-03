@@ -44,7 +44,7 @@ The most important part of the framework is the Engine. You need to know how wor
 # 1.3 Addons
 
 - Audio 
-- StackControls 
+- StackControls [[Documentation](https://github.com/fraxken/United-framework/wiki/StackControls)]
 - Shortcut (Input & Mouse) 
 
 # Community Addons
