@@ -1,4 +1,4 @@
-The united framework bring you a background structure to build your game. We build the framework code to be efficient and type safe. We are targeting a framework capable of controlling it's execution environment to be sure that all parts of the game is under control.
+The section wiki is here to help you to understand how work each part of the core addons. 
 
 # 1.1 Collections
 
@@ -36,7 +36,7 @@ The most important part of the framework is the Engine. You need to know how wor
 - Engine
 - Addons
 - Behavior 
-- Timer & Clock (Addons)
+- Timer
 - Scanner
 - Font & Tree
 
@@ -46,14 +46,6 @@ The most important part of the framework is the Engine. You need to know how wor
 - StackControls 
 - Shortcut (Input & Mouse) 
 
-# Roadmap 
+# Community Addons
 
-- Better collections
-- Engine & Chunk work together to the same goal.
-- Astar addon
-- Camera addon (2D, 3D, Animated...) 
-- HTML5 UI Addon (Vanilla integration) 
-- Vector UI Addon (Button,Container,Input, CSS Like editing...) 
-- Area (Multiple area, multiple form : Circle,Rectangle ...) for 2D / 3D.
-
-Your addon ? (pull request) ! 
+# Tutorial
