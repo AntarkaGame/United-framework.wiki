@@ -20,6 +20,6 @@
 
 # Addons
 
-- Audio
+- [Audio](https://github.com/fraxken/United-framework/wiki/Audio)
 - [StackControls](https://github.com/fraxken/United-frameworks/wiki/StackControls)
 - [Mouse & Keyboard](https://github.com/fraxken/United-framework/wiki/Shortcuts)
