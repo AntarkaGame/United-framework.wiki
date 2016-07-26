@@ -1,29 +1,37 @@
 # StackControls 
 
-> Contribued by Purexo : @Purexo_ on twitter! 
+> A breaking change is comming for v1.3>+.
 
-Permet de gérer des combinaisons d'actions et un support multikey pour une seul et même action. Permet aussi de gérer le clavier et le gamepad en même temps. 
+StackControls is an object-oriented class to manage multiple key entries for the same action. StackControls support keyboard and mouse actions. We work on the gamepad & mobile support.
 
 ## Exemple 
 
 ```javascript
-class sampleControls extends United.StackControls.Controls {
-    
+class PlayerControl extends United.StackControls.Controls {
+
     UP : United.StackControls.Action = new United.StackControls.Action({
-        keyboard: ["Z", "W", "UP"]
+        keyboard: ["Z", "UP", "W"]
+    });
+
+    DOWN : United.StackControls.Action = new United.StackControls.Action({
+        keyboard: ["S", "DOWN"]
     });
 
     LEFT : United.StackControls.Action = new United.StackControls.Action({
-        keyboard: ["Q", "A", "LEFT"]
+        keyboard: ["Q", "LEFT", "A"]
     });
 
     RIGHT : United.StackControls.Action =  new United.StackControls.Action({
-        keyboard: ["D", "RIGHT"],
+        keyboard: ["D", "RIGHT", "D"],
     });
 
     JUMP : United.StackControls.Action =  new United.StackControls.Action({
         keyboard: ["SPACE"],
         mButton: [2]
+    });
+
+    USE : United.StackControls.Action =  new United.StackControls.Action({
+        keyboard: ["E"]
     });
 
     __ROULADE : United.StackControls.Action = new United.StackControls.Action({
@@ -34,45 +42,117 @@ class sampleControls extends United.StackControls.Controls {
         return this.__ROULADE.isDown() && (this.LEFT.wasJustPressed() || this.RIGHT.wasJustPressed())
     }
 
-    constructor(){super(null)}
+    constructor(){
+      super(null)
+    }
+
 }
 ```
 
-## Exemple d'utilisation dans un behavior 
+## Example on echo of life
+
+This is how we use controls on our player update method. Note : we link the controls to the global chunk.
 
 ```javascript
-class PlayerBehavior extends United.Behavior {
-    
-    private controls : sampleControls = new sampleControls();
-    
-    awake() {
-        Sup.log("Player awake!");
-        Game.declare('playerSpeed',0.004);
-        Game.declare('playerJumpSpeed',0.15);
-    }
+update() {
 
-    main($) {
-        Sup.ArcadePhysics2D.collides(this.actor.arcadeBody2D,Sup.ArcadePhysics2D.getAllBodies());
-        const Velocity : Sup.Math.Vector2 = this.actor.arcadeBody2D.getVelocity();
-        
-        if(this.controls.RIGHT.isDown()) {
-            Velocity.x += $.playerSpeed;
+    Sup.ArcadePhysics2D.collides(this.actor.arcadeBody2D, Sup.ArcadePhysics2D.getAllBodies().filter((eachBody) => {
+        return !~eachBody.actor.getName().indexOf("Box")
+    }));
+
+    if(!this.$.paused && !this.$.isEnd) {
+
+        // Fade pulse!
+        if(this.walk(105)) {
+            this.$.echo.pulse(45);
         }
-        else if(this.controls.LEFT.isDown()) {
-            Velocity.x -= $.playerSpeed;
+
+        // Die condition!
+        if(this.actor.getY() <= -2) {
+            this.$.triggers.emit("playerDie");
+            return;
+        }
+
+
+        let velocity : Sup.Math.Vector2 = this.actor.arcadeBody2D.getVelocity();
+
+        const touchBottom : boolean = this.actor.arcadeBody2D.getTouches().bottom;
+        const touchLeft : boolean = this.actor.arcadeBody2D.getTouches().left;
+        const touchRight : boolean = this.actor.arcadeBody2D.getTouches().right;
+
+        // Jump
+        if(this.$.control.JUMP.wasJustPressed()) {
+            if( touchBottom ) {
+                velocity.y = this.jumpVelocity;
+            }
+            else if(!touchBottom && touchLeft && !touchRight) {
+                velocity.y = this.jumpVelocity / 1.5;
+            }
+            else if(!touchBottom && touchRight && !touchLeft) {
+                velocity.y = this.jumpVelocity / 1.5;
+            }
+        }
+
+        // Ladder
+        if(this.isTile("ladder",this.ladderLayer)) {
+            this.onLadder = true;
+            this.actor.spriteRenderer.setAnimation("Ladder");
+            if(this.$.control.JUMP.wasJustPressed()) {
+                velocity.y += this.jumpVelocity / 2;
+            }
+
+            if (this.$.control.UP.isDown()) {
+                velocity.y = this.ladderVelocity;
+            }
+            else if(this.$.control.DOWN.isDown()) {
+                velocity.y = -this.ladderVelocity;
+            }else {
+                velocity.y = 0;
+                this.actor.spriteRenderer.setAnimation("IdleLadder");
+            }
+        }  
+        else {
+            this.onLadder = false;
+        }
+
+        this.actor.arcadeBody2D.setCustomGravityY(this.onLadder ? 0 : -0.005);
+
+        // Redefine max horizontal speed if we are on a ladder!
+        const maxSpeed: number = this.onLadder ? this.speed * 0.25 : this.speed;
+
+
+        // Left / Right / Idle
+        if(this.$.control.RIGHT.isDown()) {
+            if (velocity.x < maxSpeed) {
+                velocity.x += maxSpeed/15;
+            }
+            this.actor.spriteRenderer.setHorizontalFlip(false);
+            if(!this.onLadder) {
+                this.actor.spriteRenderer.setAnimation("Walk");
+            }
+        }
+        else if(this.$.control.LEFT.isDown()) {
+            if (velocity.x > -maxSpeed) {
+                velocity.x -= maxSpeed/15;
+            }
+            this.actor.spriteRenderer.setHorizontalFlip(true);
+            if(!this.onLadder) {
+                this.actor.spriteRenderer.setAnimation("Walk");
+            }
         }
         else {
-            Velocity.x = 0;
+            velocity.x /= 1.4;
+            if(!this.onLadder) this.actor.spriteRenderer.setAnimation("Idle");
         }
-        
-        if(this.controls.UP.wasJustPressed()) {
-            Velocity.y += $.playerJumpSpeed;
-        }
-        
-        this.actor.arcadeBody2D.setVelocity(Velocity);
+
+
+        this.actor.arcadeBody2D.setVelocity(velocity);
     }
+    else {
+        // Pause velocity !
+    }
+
 }
-Sup.registerBehavior(PlayerBehavior);
 ```
 
 ## Actions méthodes 
