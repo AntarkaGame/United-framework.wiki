@@ -122,9 +122,9 @@ update() {
 }
 ```
 
-## Actions méthodes 
+## Actions methods
 
-#### isDown() 
-#### isAllDown() 
-#### wasJustPressed() 
-#### wasJustReleased()
+##### isDown() 
+##### isAllDown() 
+##### wasJustPressed() 
+##### wasJustReleased()
