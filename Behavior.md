@@ -2,7 +2,7 @@
 
 The United behavior is a high-level implementation of Sup.Behavior that implements own framework feature like Timer & Events.
 
-With the behavior you can easily make timer or acceed to the global chunk. 
+With the behavior you can easily make timer or acceed to the current scene chunk. You have to put the chunk interface at the generic place to get typings on `$`.
 
 ```ts
 class TestBehavior extends United.Behavior<any> {
@@ -26,4 +26,44 @@ class TestBehavior extends United.Behavior<any> {
 Sup.registerBehavior(TestBehavior);
 ```
 
-Behavior can be set with the global scene interface.
+An another concrete example from Echo of life : 
+
+```ts
+class PicsBehavior extends United.Behavior<Game> {
+
+    update() {
+        if(Sup.ArcadePhysics2D.intersects(this.actor.arcadeBody2D,this.$.player.arcadeBody2D)) {
+            this.$.triggers.emit("playerDie");
+        }
+    }
+    
+}
+Sup.registerBehavior(PicsBehavior);
+```
+
+## Method
+
+Get current scene chunk.
+```ts
+protected get $<T>() : T
+```
+
+Timer walk (elapsed % interval == 0) 
+```ts
+walk(interval: number) : boolean
+```
+
+Timer elapsed (Match a specific elapsedtime)
+```ts
+elapsed(elapsedTime: number) : number
+```
+
+Each united behavior link a "eventEmitter" to the actor. So you can make something like that : 
+```ts
+this.actor["events"].on("action",function(msg: string) {
+    Sup.log(msg);
+});
+
+// On a another script
+Sup.getActor("behaviorActor")["events"].emit("action","hello world");
+```
