@@ -1,8 +1,6 @@
 # Engine
 
-> Page under development
-
-Engine is the hearth of the United framework. 
+Engine is the hearth of the United framework. You have to declare manually your scene to the framework to load correctly your game.
 
 ## Define your main scenes 
 
@@ -51,7 +49,7 @@ Do not use the Superpowers "loadScene" but use the `United.Engine.activeScene = 
 
 Return the global Chunk.
 ```ts
-static get $<T>() : United.Collections.Chunk<any>
+static get $<T>() : United.Collections.Chunk<T>
 ```
 
 Know if the engine have a registered Scene
@@ -61,7 +59,7 @@ static hasScene(sceneName: string) : boolean
 
 Register a new addon into the current active Scene or into a specific sub scene.
 ```ts
-registerAddon<T extends United.Addons>(addon: T,scene?: string) : boolean
+static registerAddon<T extends United.Addons>(addon: T,scene?: string) : boolean
 ```
 
 Know if the current have the following addon registered
