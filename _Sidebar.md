@@ -3,6 +3,7 @@
 # Collections 
 
 - [Set](https://github.com/fraxken/United-frameworks/wiki/Set)
+- [Map](https://github.com/AntarkaGame/United-framework/wiki/Map)
 - [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
 - [BinaryHeap](https://github.com/AntarkaGame/United-framework/wiki/binaryHeap)
 - Queue
