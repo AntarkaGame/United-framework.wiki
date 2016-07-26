@@ -43,9 +43,8 @@ stop() : void
 reset() : void
 ```
 
-Not implemented !
 ```ts
-toFormat(format: string) : number
+getTick(interval: number) : number
 ```
 
 ```ts
