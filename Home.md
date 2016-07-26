@@ -6,7 +6,7 @@ The section wiki is here to help you to understand how work each part of the cor
 
 - List<T> 
 - Set [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Set)]
-- Map<string,V>
+- Map<string,V> [[Documentation](https://github.com/AntarkaGame/United-framework/wiki/Map)]
 - Chunk [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Chunk)]
 - BinaryHeap<T> [[Documentation](https://github.com/AntarkaGame/United-framework/wiki/binaryHeap)]
 - Queue<T>
