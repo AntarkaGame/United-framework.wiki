@@ -5,7 +5,6 @@ The section wiki is here to help you to understand how work each part of the cor
 > Warning : Under development 
 
 - List<T> 
-- SortedList<T> (comming soon...) 
 - Set [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Set)]
 - Map<string,V>
 - Chunk [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Chunk)]
