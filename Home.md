@@ -2,16 +2,16 @@ The section wiki is here to help you to understand how work each part of the cor
 
 # Collections
 
-> Warning : Under development 
+> Warning : Many of these collections are in alpha stage.
 
 - List<T> 
 - Set [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Set)]
 - Map<string,V> [[Documentation](https://github.com/AntarkaGame/United-framework/wiki/Map)]
 - Chunk [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Chunk)]
 - BinaryHeap<T> [[Documentation](https://github.com/AntarkaGame/United-framework/wiki/binaryHeap)]
-- Queue<T>
-- PriorityQueue<T>
-- Stack<T>
+- Queue<T> (FIFO)
+- PriorityQueue<T> (FIFO BinaryHeap)
+- Stack<T> (LIFO)
 
 ### How declare one of these collections ? 
 
@@ -34,7 +34,7 @@ The most important part of the framework is the Engine. You need to know how his
 - Font (Deprecated) [[Documentation](https://github.com/fraxken/United-framework/wiki/Font-API)]
 - Area
 
-# Official Addons
+# Addons
 
 - Audio [[Documentation](https://github.com/fraxken/United-framework/wiki/Audio)]
 - StackControls [[Documentation](https://github.com/fraxken/United-framework/wiki/StackControls)]
