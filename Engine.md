@@ -91,3 +91,9 @@ Dont use it (the main while already use it by default).
 ```ts
 static update() : void
 ```
+
+## Roadmap 
+
+- Add support for SceneSchema. Ability to create a multiple entry of the same scene configuration. Very usefull for a game oriented "scenes levels".
+- Better typings.
+- Ability to get `$` when event emitting.
