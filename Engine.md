@@ -6,28 +6,72 @@ Engine is the hearth of the United framework.
 
 ## Define your main scenes 
 
-Make a "global" script on your superpowers project (put it under the framework). And now register your main scenes to the engine :
+Make a "global" script on your superpowers project (put it under the framework). And now register your main scenes to the engine (example code from Echo of life) : 
 
 ```ts
-United.Engine.addScene("menu","Projets/Scenes/menu");
-United.Engine.addScene("game","Projets/Scenes/Jeu");
-United.Engine.activeScene = "menu";
+interface Game {
+    hud?: United.HUD;
+    player?: Sup.Actor;
+    control?: PlayerControl;
+    camera?: Sup.Actor;
+    playerSpeed?: number;
+    echo?: Echo;
+    triggers?: EventEmitter;
+    paused?: boolean;
+    isEnd?: boolean;
+}
+
+const DefaultChunk : United.Collections.Chunk<Game> = new United.Collections.Chunk<Game>({
+    control: new PlayerControl(),
+    triggers: new EventEmitter(),
+    paused: false,
+    isEnd: false
+});
+
+const U_Scene_Level1: United.Scene<Game> = new United.Scene<Game>({
+    name: "Level1",
+    asset: "Projet/Scenes/Level1",
+    chunk: DefaultChunk.clone()
+});
+
+const U_Scene_Level2: United.Scene<Game> = new United.Scene<Game>({
+    name: "Level2",
+    asset: "Projet/Scenes/Level2",
+    chunk: DefaultChunk.clone()
+});
+
+United.Engine.activeScene = "Level1";
 ```
 
 ## Changing scene 
 
-Do not use the Superpowers "loadScene" but use the `United.Engine.loadScene("menu")` . The Engine have to make a bulk of modification into the core for switching correctly between scenes (Like chunk & addons clearing). 
+Do not use the Superpowers "loadScene" but use the `United.Engine.activeScene = "Level2"` . The Engine have to make a bulk of modification into the core for switching correctly between scenes (Like chunk & addons clearing). 
 
 ## Class methods
 
 Return the global Chunk.
 ```ts
-static get $() : United.Collections.Chunk<any>
+static get $<T>() : United.Collections.Chunk<any>
+```
+
+Know if the engine have a registered Scene
+```ts
+static hasScene(sceneName: string) : boolean
 ```
 
 Register a new addon into the current active Scene or into a specific sub scene.
 ```ts
 registerAddon<T extends United.Addons>(addon: T,scene?: string) : boolean
+```
+
+Know if the current have the following addon registered
+```ts
+static ifAddonRegistered<T extends United.Addon> (addon: T): boolean
+```
+
+Restrict a chunk. Unstable feature for now.
+```ts
+static restrictChunk<T>(chunk: United.Collections.Chunk<T> , sceneName: string) : void
 ```
 
 Add a new main scene to the engine!
