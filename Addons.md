@@ -1,11 +1,11 @@
 # Addons
 
-Addons are modules that are automatically updated by the engine. **It's not necessary to update a class extended by United.Addons** ! The abstract class addons is extended by **EventEmitter** which allows to manage events on each extended class.
+Addons are modules that are automatically updated by the engine. **It's not necessary to update a class extended by United.Addon** ! The abstract class addons is extended by **EventEmitter** which allows to manage events on each extended class.
 
 For exemple, i make a new building class for my game : 
 
 ```ts
-class Building extends United.Addons {
+class Building extends United.Addon {
     
     public mineral: number;
 
@@ -14,7 +14,9 @@ class Building extends United.Addons {
     private delay: number;
     
     constructor(public name: string,day: number,delay: number) {
-        super();
+        super({
+            defaultName: "Building"
+        });
         this.mineral = 0;
         this.day = day;
         this.delay = delay;
@@ -40,15 +42,3 @@ MineralFactory.on("receivingMineral",(mineral) => {
 ```
 
 No need to update these buildings... The engine do it for you ! That simplify many process where you need behavior. That doesn't means you dont need a real behavior with an actor when you make a graphical game ! But that can separate the update process properly and save the update component for renderer events.
-
-## Complete Abstract class 
-
-```ts
-export abstract class Addons extends EventEmitter {
-    constructor() {
-        super();
-        United.Engine.registerAddon(this);
-    }
-    abstract update();
-}
-```
