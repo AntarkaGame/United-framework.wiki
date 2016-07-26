@@ -21,9 +21,3 @@ else {
 ```ts
 exist(path: string) : Sup.Asset
 ```
-
-> Test the type of asset (Sprite ? Models ?).. 
-
-```ts
-is(path: string,type: string) : boolean
-```
