@@ -7,7 +7,7 @@ The section wiki is here to help you to understand how work each part of the cor
 - List<T> 
 - SortedList<T> (comming soon...) 
 - Set [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Set)]
-- Dictionnary<K,V> (comming soon...) 
+- Map<string,V>
 - Chunk [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Chunk)]
 - BinaryHeap<T>
 - Queue<T>
@@ -26,13 +26,14 @@ The most important part of the framework is the Engine. You need to know how his
 
 ![How work the framework](https://i.imgur.com/pHuXWBu.jpg)
 
-- Engine [[Documentation](https://github.com/fraxken/United-framework/wiki/Engine)]
+- Engine & Scenes [[Documentation](https://github.com/fraxken/United-framework/wiki/Engine)]
 - Addons [[Documentation](https://github.com/fraxken/United-framework/wiki/Addons)]
 - Behavior [[Documentation](https://github.com/fraxken/United-framework/wiki/Behavior)]
 - Timer [[Documentation](https://github.com/fraxken/United-framework/wiki/Timer)]
 - Scanner [[Documentation](https://github.com/fraxken/United-framework/wiki/Scanner)]
 - Tree [[Documentation](https://github.com/fraxken/United-framework/wiki/Tree-API)]
-- Font [[Documentation](https://github.com/fraxken/United-framework/wiki/Font-API)]
+- Font (Deprecated) [[Documentation](https://github.com/fraxken/United-framework/wiki/Font-API)]
+- Area
 
 # Official Addons
 
@@ -40,15 +41,4 @@ The most important part of the framework is the Engine. You need to know how his
 - StackControls [[Documentation](https://github.com/fraxken/United-framework/wiki/StackControls)]
 - Mouse & Keyboard [[Documentation](https://github.com/fraxken/United-framework/wiki/Shortcuts)]
 
-#### Comming soon 
 
-- HTML5 UI
-- Vector UI
-- Astar
-- ActorAnimation 
-- Camera Set (2D, 3D, Show levels) with smooth movement.
-- Three CubeMap maker
-
-# Community Addons
-
-Pull request your own addon ! (Maybe he going to be official)
