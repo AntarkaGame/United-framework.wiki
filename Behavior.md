@@ -5,10 +5,10 @@ The United behavior is a high-level implementation of Sup.Behavior that implemen
 With the behavior you can easily make timer or acceed to the global chunk. 
 
 ```ts
-class TestBehavior extends United.Behavior {
+class TestBehavior extends United.Behavior<any> {
     awake() {
         this.$.playerActor = this.actor; // Register playerActor on the global chunk, retrieve it anywhere on your game
-        // Equal to = United.Engine.$.playerActor = this.actor;
+        // Equal to = United.Engine.$<any>().playerActor = this.actor;
         
         // Send and receive events between different behavior with the actor!
         this.$.playerActor.events.on("yolo",function() {
@@ -26,4 +26,4 @@ class TestBehavior extends United.Behavior {
 Sup.registerBehavior(TestBehavior);
 ```
 
-Behavior component is under development, we need to review many thing about it (and maybe add new cool methode to the behavior).
+Behavior can be set with the global scene interface.
