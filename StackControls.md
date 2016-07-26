@@ -55,42 +55,14 @@ This is how we use controls on our player update method. Note : we link the cont
 
 ```javascript
 update() {
-
-    Sup.ArcadePhysics2D.collides(this.actor.arcadeBody2D, Sup.ArcadePhysics2D.getAllBodies().filter((eachBody) => {
-        return !~eachBody.actor.getName().indexOf("Box")
-    }));
-
     if(!this.$.paused && !this.$.isEnd) {
-
-        // Fade pulse!
-        if(this.walk(105)) {
-            this.$.echo.pulse(45);
-        }
-
-        // Die condition!
-        if(this.actor.getY() <= -2) {
-            this.$.triggers.emit("playerDie");
-            return;
-        }
-
-
         let velocity : Sup.Math.Vector2 = this.actor.arcadeBody2D.getVelocity();
-
         const touchBottom : boolean = this.actor.arcadeBody2D.getTouches().bottom;
         const touchLeft : boolean = this.actor.arcadeBody2D.getTouches().left;
         const touchRight : boolean = this.actor.arcadeBody2D.getTouches().right;
 
-        // Jump
         if(this.$.control.JUMP.wasJustPressed()) {
-            if( touchBottom ) {
-                velocity.y = this.jumpVelocity;
-            }
-            else if(!touchBottom && touchLeft && !touchRight) {
-                velocity.y = this.jumpVelocity / 1.5;
-            }
-            else if(!touchBottom && touchRight && !touchLeft) {
-                velocity.y = this.jumpVelocity / 1.5;
-            }
+            // Jump action
         }
 
         // Ladder
@@ -120,7 +92,6 @@ update() {
         // Redefine max horizontal speed if we are on a ladder!
         const maxSpeed: number = this.onLadder ? this.speed * 0.25 : this.speed;
 
-
         // Left / Right / Idle
         if(this.$.control.RIGHT.isDown()) {
             if (velocity.x < maxSpeed) {
@@ -148,10 +119,6 @@ update() {
 
         this.actor.arcadeBody2D.setVelocity(velocity);
     }
-    else {
-        // Pause velocity !
-    }
-
 }
 ```
 
