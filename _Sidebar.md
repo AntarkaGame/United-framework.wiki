@@ -4,7 +4,7 @@
 
 - [Set](https://github.com/fraxken/United-frameworks/wiki/Set)
 - [Chunk](https://github.com/fraxken/United-frameworks/wiki/Chunk)
-- BinaryHeap
+- [BinaryHeap](https://github.com/AntarkaGame/United-framework/wiki/binaryHeap)
 - Queue
 - Stack
 
