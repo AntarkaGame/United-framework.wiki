@@ -8,7 +8,7 @@ The section wiki is here to help you to understand how work each part of the cor
 - Set [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Set)]
 - Map<string,V>
 - Chunk [[Documentation](https://github.com/fraxken/United-frameworks/wiki/Chunk)]
-- BinaryHeap<T> [[Documentation]](https://github.com/AntarkaGame/United-framework/wiki/binaryHeap)
+- BinaryHeap<T> [[Documentation](https://github.com/AntarkaGame/United-framework/wiki/binaryHeap)]
 - Queue<T>
 - PriorityQueue<T>
 - Stack<T>
