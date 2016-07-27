@@ -32,7 +32,7 @@ The most important part of the framework is the Engine. You need to know how his
 - Scanner [[Documentation](https://github.com/fraxken/United-framework/wiki/Scanner)]
 - Tree [[Documentation](https://github.com/fraxken/United-framework/wiki/Tree-API)]
 - Font (Deprecated) [[Documentation](https://github.com/fraxken/United-framework/wiki/Font-API)]
-- Area
+- Area [[Documentation](https://github.com/AntarkaGame/United-framework/wiki/Area)]
 
 # Addons
 
