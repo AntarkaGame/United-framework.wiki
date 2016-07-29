@@ -57,3 +57,8 @@ interface AddonConstructor {
 You can set the addon to global true. That's mean your addon is not linked to a scene but to the engine. It's still continue to update between scenes (usefull for playlist plugin for example). 
 
 lockingScene is usefull is you want to lock the addon to a specific scene of your game. parentAddon have the same behavior with addon. This two arguments are in alpha stage.
+
+## Roadmap 
+
+- Log support.
+- Multi-threading native support.
