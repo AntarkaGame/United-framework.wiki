@@ -26,6 +26,8 @@ class TestBehavior extends United.Behavior<any> {
 Sup.registerBehavior(TestBehavior);
 ```
 
+United Behavior has the same methods as Sup.Behavior : `Awake`, `Start`, `Update`, `Destroy`
+
 An another concrete example from Echo of life : 
 
 ```ts
@@ -41,7 +43,10 @@ class PicsBehavior extends United.Behavior<Game> {
 Sup.registerBehavior(PicsBehavior);
 ```
 
-## Method
+No need to make a `getBehavior` or to set a `global variable`. The framework do the job for you :) 
+And more that make eventEmitter more powerfull than never... 
+
+## Methods
 
 Get current scene chunk.
 ```ts
@@ -67,3 +72,7 @@ this.actor["events"].on("action",function(msg: string) {
 // On a another script
 Sup.getActor("behaviorActor")["events"].emit("action","hello world");
 ```
+
+## Roadmap
+
+- Replace United.Timer by United.Clock
