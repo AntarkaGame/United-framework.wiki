@@ -2,6 +2,8 @@
 
 Engine is the hearth of the United framework. You have to declare manually your scene to the framework to load correctly your game.
 
+A scene object is an abstracted component for the Engine. We made this class to set a clear separation. Also we made some other action on this object like a scenePath verification. 
+
 ## Define your main scenes 
 
 Make a "global" script on your superpowers project (put it under the framework). And now register your main scenes to the engine (example code from Echo of life) : 
@@ -41,9 +43,15 @@ const U_Scene_Level2: United.Scene<Game> = new United.Scene<Game>({
 United.Engine.activeScene = "Level1";
 ```
 
+In this case you have to understand that the chunk represent "global" variables recheable in our game. Chunk provide cool features like easy reseatable triggers, and soon mapping/observable system.
+
 ## Changing scene 
 
 Do not use the Superpowers "loadScene" but use the `United.Engine.activeScene = "Level2"` . The Engine have to make a bulk of modification into the core for switching correctly between scenes (Like chunk & addons clearing). 
+
+## Engine work himself 
+
+The Engine do the work solo. Another features linked to the Engine are in link with Addons.
 
 ## Class methods
 
