@@ -2,16 +2,16 @@
 
 The scanner can retrieve and store a set of actors sorting by prefix which allows a set of actions on specific groups.
 
-## Exemple
+## Example
 
 ```javascript
-const Scanner = new United.Scanner(this.actor,["UI_","TD_"]);
+const Scanner : United.Scanner = new United.Scanner(this.actor,["UI_","TD_"]);
 Scanner.forEach("UI_",(actor: Sup.Actor) => {
     Sup.log(actor.getName());
 });
 ```
 
-## Méthodes 
+## Methods
 
 > Permet de scanner un nouveau container tout en ajoutant/créant des préfixs.
 ```javascript
